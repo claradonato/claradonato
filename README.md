@@ -20,11 +20,8 @@
   />
 
    <!-- Linguagens mais usadas -->
-  <img 
-    alt="Top Languages" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=claradonato&layout=compact&theme=tokyonight&hide_border=true&bg_color=000000&title_color=79c0ff&text_color=ffffff&langs_count=6" 
-    width="40%" 
-  />
+  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=claradonato&theme=tokyonight&layout=compact&langs_count=6&size_weight=0&count_weight=1&hide_border=true&bg_color=000000&title_color=79c0ff&text_color=ffffff" width="40%" />
+
 
 </div>
 
