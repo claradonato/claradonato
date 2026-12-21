@@ -1,11 +1,11 @@
-[README.md](https://github.com/user-attachments/files/36629998/README.md)
-[README.md](https://github.com/user-attachments/files/36629992/README.md)<p align="right">
+[README(1).md](https://github.com/user-attachments/files/36657068/README.1.md)
+<p align="right">
   🇧🇷 Português · <a href="README.en.md">🇬🇧 English</a>
 </p>
 
 <!-- Folha de papel com texto digitando -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=22&duration=3500&pause=1200&color=3B2F2F&background=F4ECD8&center=true&vCenter=true&width=620&height=90&lines=Ol%C3%A1%2C+eu+sou+a+Clara+Donato.;Cientista+da+computa%C3%A7%C3%A3o+em+constru%C3%A7%C3%A3o.;Primeiro+eu+entendo.+Depois+eu+planejo.;S%C3%B3+ent%C3%A3o+eu+otimizo." alt="Olá, eu sou a Clara Donato" />
+  <img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=22&duration=3500&pause=1200&color=3B2F2F&background=F4ECD8&center=true&vCenter=true&width=620&height=90&lines=Oi%2C+meu+nome+%C3%A9+Clara+Donato.;Pode+me+chamar+de+Donato.;Cientista+da+computa%C3%A7%C3%A3o+em+constru%C3%A7%C3%A3o.;Primeiro+eu+entendo.+Depois+eu+planejo.;S%C3%B3+ent%C3%A3o+eu+otimizo." alt="Oi, meu nome é Clara Donato" />
 </p>
 
 <p align="center">
@@ -38,7 +38,11 @@ No desenvolvimento, trabalho com **SDD (Spec-Driven Development)**: a especifica
 ### 🧰 Capítulo III · Ferramentas de trabalho
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,linux,fedora,git,bash&theme=dark" alt="Java, Spring, Python, Linux, Fedora, Git, Bash" />
+  <img src="https://skillicons.dev/icons?i=java,spring,python,linux,git,bash&theme=dark" alt="Java, Spring, Python, Linux, Git, Bash" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora" />
 </p>
 
 - **Java + Spring Boot** para back-end
@@ -65,6 +69,8 @@ No desenvolvimento, trabalho com **SDD (Spec-Driven Development)**: a especifica
   </a>
 </p>
 
+> 💸 **GranaLab:** aplicação web idealizada em equipe utilizando Spec-Driven Development, com meu papel no backend utilizando Spring Boot (Java).
+
 ### 📈 Capítulo VI · O diário de bordo
 
 <p align="center">
@@ -82,8 +88,8 @@ No desenvolvimento, trabalho com **SDD (Spec-Driven Development)**: a especifica
 ### ✉️ Vamos conversar?
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:SEU-EMAIL"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/maria-clara-donato-953a37247/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:clara.donato02@aluno.ifce.edu.br"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <p align="center"><sub>“Da abstração ao algoritmo.” ✒️</sub></p>
