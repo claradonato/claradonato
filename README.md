@@ -1,61 +1,89 @@
-## 🔢 Da abstração ao algoritmo
+[README.md](https://github.com/user-attachments/files/36629998/README.md)
+[README.md](https://github.com/user-attachments/files/36629992/README.md)<p align="right">
+  🇧🇷 Português · <a href="README.en.md">🇬🇧 English</a>
+</p>
+
+<!-- Folha de papel com texto digitando -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=22&duration=3500&pause=1200&color=3B2F2F&background=F4ECD8&center=true&vCenter=true&width=620&height=90&lines=Ol%C3%A1%2C+eu+sou+a+Clara+Donato.;Cientista+da+computa%C3%A7%C3%A3o+em+constru%C3%A7%C3%A3o.;Primeiro+eu+entendo.+Depois+eu+planejo.;S%C3%B3+ent%C3%A3o+eu+otimizo." alt="Olá, eu sou a Clara Donato" />
+</p>
 
 <p align="center">
-  <code><strong>Python</strong></code> |
-  <code><strong>JavaScript</strong></code> |
-  <code><strong>TypeScript</strong></code> |
-  <code><strong>Power BI</strong></code> |
-  <code><strong>Pandas</strong></code> |
-  <code><strong>Algoritmos</strong></code> |
-  <code><strong>Ciência</strong></code> |
-  <code><strong>Linux</strong></code>
+  <i>“A vida não examinada não vale a pena ser vivida.”</i><br>
+  <sub>— Sócrates, em <b>Apologia</b>, de Platão</sub>
 </p>
-<div align="center">
 
-  <!-- Streak (total, current 🔥 e longest) -->
-  <img 
-    alt="GitHub Streak Stats" 
-    src="https://github-readme-streak-stats-eight.vercel.app/?user=claradonato&theme=tokyonight&hide_border=true&background=000000&ring=79c0ff&fire=ff7f50&currStreakLabel=79c0ff&sideLabels=ffffff" 
-    width="40%" 
-  />
+---
 
-   <!-- Linguagens mais usadas -->
-  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=claradonato&theme=tokyonight&layout=compact&langs_count=6&size_weight=0&count_weight=1&hide_border=true&bg_color=000000&title_color=79c0ff&text_color=ffffff" width="40%" />
+### 📖 Capítulo I · Quem sou
 
+Sou cientista da computação e gosto de estudar a fundo os assuntos do agora.
+Hoje sou **intercambista do IFCE** e estou me preparando para estudar em **Portugal** 🇵🇹.
+No caminho até aqui passei por **pesquisa, extensão e monitoria**.
 
-</div>
+> **Metódica · Estratégica · Eficiente**
+> Antes de escrever uma linha, eu entendo o problema e planejo cada passo.
+> Depois, otimizo tudo o que der, até as tarefas do dia a dia.
 
+### 🔭 Capítulo II · Para onde vou
 
-### 💻 Estudando atualmente:
-- **JavaScript:**
-  - Aprofundando fundamentos para estruturação de algoritmos e lógica computacional
-  - Explorando o uso da linguagem no contexto de servidores, estruturas de dados e fundamentos teóricos
+Meu foco de pesquisa é **Engenharia de Sistemas e Infraestrutura de IA**:
 
-- **Python:**
-  - Manipulação de dados com `pandas`, visualização com `matplotlib`
-  - Criação de scripts para automação de tarefas e leitura/escrita de arquivos
-  - Explorando conceitos de data science, análise exploratória e organização de dados
+- ⚙️ otimização de recursos computacionais
+- 🌐 implantação de modelos em ambientes distribuídos
+- 🚀 MLOps para levar modelos à produção com escala e eficiência
 
-### 🐧 Sistema Operacional:
-- Usuário de **Fedora Linux**, com interesse em terminal, scripts bash, software livre e ecossistemas open-source
+No desenvolvimento, trabalho com **SDD (Spec-Driven Development)**: a especificação vem antes do código.
 
-### 🌱 Outros interesses:
-- Jogos de tabuleiro
-- Atividades ao ar livre
-- Filosofia
-- Pintura
+### 🧰 Capítulo III · Ferramentas de trabalho
 
-<!--
-**claradonato/claradonato** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,linux,fedora,git,bash&theme=dark" alt="Java, Spring, Python, Linux, Fedora, Git, Bash" />
+</p>
 
-Here are some ideas to get you started:
+- **Java + Spring Boot** para back-end
+- **Python** para IA, análise e ciência de dados, e automação de tarefas
+- **Fedora Linux** no dia a dia, com terminal, scripts bash e software livre 🐧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📚 Capítulo IV · Lendo agora
+
+- Sistemas e infraestrutura de IA, recursos computacionais
+- Sistemas distribuídos
+- Inglês
+
+### 🗂️ Capítulo V · Projetos em destaque
+
+<p align="center">
+  <a href="https://github.com/claradonato/Tabulando-Control-Center">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=claradonato&repo=Tabulando-Control-Center&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  </a>
+  <a href="https://github.com/claradonato/SistemaGestaoCursosPOO">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=claradonato&repo=SistemaGestaoCursosPOO&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  </a>
+  <a href="https://github.com/Isabela-Linhares-Silva/GranaLab">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Isabela-Linhares-Silva&repo=GranaLab&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  </a>
+</p>
+
+### 📈 Capítulo VI · O diário de bordo
+
+<p align="center">
+  <img width="49%" src="https://github-readme-streak-stats-eight.vercel.app/?user=claradonato&theme=tokyonight&hide_border=true&background=0d1117&ring=79c0ff&fire=ff7f50" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=claradonato&theme=tokyonight&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117" />
+</p>
+<p align="center">
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=claradonato&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" />
+</p>
+
+### 🌱 Epílogo · Fora da tela
+
+🎲 Jogos de tabuleiro · 🌳 Atividades ao ar livre · 🏛️ Filosofia · 🎨 Pintura
+
+### ✉️ Vamos conversar?
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:SEU-EMAIL"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+<p align="center"><sub>“Da abstração ao algoritmo.” ✒️</sub></p>
