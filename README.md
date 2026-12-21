@@ -78,7 +78,7 @@ No desenvolvimento, trabalho com **SDD (Spec-Driven Development)**: a especifica
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=claradonato&theme=tokyonight&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117" />
 </p>
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=claradonato&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" />
+  <img width="98%" src="https://ghchart.rshah.org/79c0ff/claradonato" />
 </p>
 
 ### 🌱 Epílogo · Fora da tela
